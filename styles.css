@@ -1,0 +1,16 @@
+* {
+    font-family: 'Urbanist', sans-serif;
+    font-weight: normal;
+}
+
+body {
+    background-color: rgb(232, 249, 255);
+}
+
+h1 {
+    font-weight: bolder;
+}
+
+h2 {
+    font-weight: bold;
+}
